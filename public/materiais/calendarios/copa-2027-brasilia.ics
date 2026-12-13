@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Copa Feminina 2027//PT-BR//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Copa 2027 – Brasília (Estádio Nacional)
+X-WR-TIMEZONE:America/Sao_Paulo
+COLOR:#F2B600
+X-APPLE-CALENDAR-COLOR:#F2B600
+BEGIN:VEVENT
+UID:copa2027-jogo3@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270625T160000Z
+DTEND:20270625T180000Z
+SUMMARY:⚽ Colômbia x Dinamarca (Brasília)
+LOCATION:Estádio Nacional\, Brasília
+DESCRIPTION:Jogo 3 – Fase de grupos – Grupo B\nEstádio Nacional\, Bra
+ sília\nHorário local: 13:00 (Brasília)\nCopa do Mundo Feminina da FIFA
+  Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo10@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270628T000000Z
+DTEND:20270628T020000Z
+SUMMARY:⚽ Coreia do Sul x Noruega (Brasília)
+LOCATION:Estádio Nacional\, Brasília
+DESCRIPTION:Jogo 10 – Fase de grupos – Grupo E\nEstádio Nacional\, Br
+ asília\nHorário local: 21:00 (Brasília)\nCopa do Mundo Feminina da FIF
+ A Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo22@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270701T170000Z
+DTEND:20270701T190000Z
+SUMMARY:⚽ Espanha x Malaui (Brasília)
+LOCATION:Estádio Nacional\, Brasília
+DESCRIPTION:Jogo 22 – Fase de grupos – Grupo C\nEstádio Nacional\, Br
+ asília\nHorário local: 14:00 (Brasília)\nCopa do Mundo Feminina da FIF
+ A Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo34@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270704T220000Z
+DTEND:20270705T000000Z
+SUMMARY:⚽ AUT/SLV (a definir) x Brasil (Brasília)
+LOCATION:Estádio Nacional\, Brasília
+DESCRIPTION:Jogo 34 – Fase de grupos – Grupo A\nEstádio Nacional\, Br
+ asília\nHorário local: 19:00 (Brasília)\nCopa do Mundo Feminina da FIF
+ A Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo40@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270706T230000Z
+DTEND:20270707T010000Z
+SUMMARY:⚽ China x Itália (Brasília)
+LOCATION:Estádio Nacional\, Brasília
+DESCRIPTION:Jogo 40 – Fase de grupos – Grupo D\nEstádio Nacional\, Br
+ asília\nHorário local: 20:00 (Brasília)\nCopa do Mundo Feminina da FIF
+ A Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo47@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270709T000000Z
+DTEND:20270709T020000Z
+SUMMARY:⚽ Suécia x Estados Unidos (Brasília)
+LOCATION:Estádio Nacional\, Brasília
+DESCRIPTION:Jogo 47 – Fase de grupos – Grupo H\nEstádio Nacional\, Br
+ asília\nHorário local: 21:00 (Brasília)\nCopa do Mundo Feminina da FIF
+ A Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo56@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270713T210000Z
+DTEND:20270713T230000Z
+SUMMARY:⚽ 1º do Grupo H x 2º do Grupo G (Brasília)
+LOCATION:Estádio Nacional\, Brasília
+DESCRIPTION:Jogo 56 – Oitavas de final\nEstádio Nacional\, Brasília\nH
+ orário local: 18:00 (Brasília)\nCopa do Mundo Feminina da FIFA Brasil 2
+ 027. Horários sujeitos a alterações.
+END:VEVENT
+END:VCALENDAR

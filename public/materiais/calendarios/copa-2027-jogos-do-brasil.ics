@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Copa Feminina 2027//PT-BR//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Copa 2027 – Jogos do Brasil
+X-WR-TIMEZONE:America/Sao_Paulo
+COLOR:#0B8043
+X-APPLE-CALENDAR-COLOR:#0B8043
+BEGIN:VEVENT
+UID:copa2027-jogo1@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270624T190000Z
+DTEND:20270624T210000Z
+SUMMARY:⚽ Brasil x Nova Zelândia (Rio de Janeiro)
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+DESCRIPTION:Jogo 1 – Fase de grupos – Grupo A\nEstádio do Maracanã\,
+  Rio de Janeiro\nHorário local: 16:00 (Brasília)\nCopa do Mundo Feminin
+ a da FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo18@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270629T230000Z
+DTEND:20270630T010000Z
+SUMMARY:⚽ Brasil x RPD da Coreia (São Paulo)
+LOCATION:Arena Itaquera\, São Paulo
+DESCRIPTION:Jogo 18 – Fase de grupos – Grupo A\nArena Itaquera\, São 
+ Paulo\nHorário local: 20:00 (Brasília)\nCopa do Mundo Feminina da FIFA 
+ Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo34@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270704T220000Z
+DTEND:20270705T000000Z
+SUMMARY:⚽ AUT/SLV (a definir) x Brasil (Brasília)
+LOCATION:Estádio Nacional\, Brasília
+DESCRIPTION:Jogo 34 – Fase de grupos – Grupo A\nEstádio Nacional\, Br
+ asília\nHorário local: 19:00 (Brasília)\nCopa do Mundo Feminina da FIF
+ A Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+END:VCALENDAR

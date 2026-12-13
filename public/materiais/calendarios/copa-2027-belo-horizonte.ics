@@ -1,0 +1,98 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Copa Feminina 2027//PT-BR//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Copa 2027 – Belo Horizonte (Estádio Mineirão)
+X-WR-TIMEZONE:America/Sao_Paulo
+COLOR:#0B8043
+X-APPLE-CALENDAR-COLOR:#0B8043
+BEGIN:VEVENT
+UID:copa2027-jogo5@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270626T180000Z
+DTEND:20270626T200000Z
+SUMMARY:⚽ Espanha x Austrália (Belo Horizonte)
+LOCATION:Estádio Mineirão\, Belo Horizonte
+DESCRIPTION:Jogo 5 – Fase de grupos – Grupo C\nEstádio Mineirão\, Be
+ lo Horizonte\nHorário local: 15:00 (Brasília)\nCopa do Mundo Feminina d
+ a FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo14@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270628T210000Z
+DTEND:20270628T230000Z
+SUMMARY:⚽ Japão x México (Belo Horizonte)
+LOCATION:Estádio Mineirão\, Belo Horizonte
+DESCRIPTION:Jogo 14 – Fase de grupos – Grupo G\nEstádio Mineirão\, B
+ elo Horizonte\nHorário local: 18:00 (Brasília)\nCopa do Mundo Feminina 
+ da FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo19@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270630T210000Z
+DTEND:20270630T230000Z
+SUMMARY:⚽ Inglaterra x Colômbia (Belo Horizonte)
+LOCATION:Estádio Mineirão\, Belo Horizonte
+DESCRIPTION:Jogo 19 – Fase de grupos – Grupo B\nEstádio Mineirão\, B
+ elo Horizonte\nHorário local: 18:00 (Brasília)\nCopa do Mundo Feminina 
+ da FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo27@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270702T160000Z
+DTEND:20270702T180000Z
+SUMMARY:⚽ Jamaica x Islândia (Belo Horizonte)
+LOCATION:Estádio Mineirão\, Belo Horizonte
+DESCRIPTION:Jogo 27 – Fase de grupos – Grupo F\nEstádio Mineirão\, B
+ elo Horizonte\nHorário local: 13:00 (Brasília)\nCopa do Mundo Feminina 
+ da FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo37@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270705T220000Z
+DTEND:20270706T000000Z
+SUMMARY:⚽ Argentina x Espanha (Belo Horizonte)
+LOCATION:Estádio Mineirão\, Belo Horizonte
+DESCRIPTION:Jogo 37 – Fase de grupos – Grupo C\nEstádio Mineirão\, B
+ elo Horizonte\nHorário local: 19:00 (Brasília)\nCopa do Mundo Feminina 
+ da FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo42@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270707T170000Z
+DTEND:20270707T190000Z
+SUMMARY:⚽ Noruega x Alemanha (Belo Horizonte)
+LOCATION:Estádio Mineirão\, Belo Horizonte
+DESCRIPTION:Jogo 42 – Fase de grupos – Grupo E\nEstádio Mineirão\, B
+ elo Horizonte\nHorário local: 14:00 (Brasília)\nCopa do Mundo Feminina 
+ da FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo51@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270711T160000Z
+DTEND:20270711T180000Z
+SUMMARY:⚽ 1º do Grupo B x 2º do Grupo A (Belo Horizonte)
+LOCATION:Estádio Mineirão\, Belo Horizonte
+DESCRIPTION:Jogo 51 – Oitavas de final\nEstádio Mineirão\, Belo Horizo
+ nte\nHorário local: 13:00 (Brasília)\nCopa do Mundo Feminina da FIFA Br
+ asil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo57@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270716T230000Z
+DTEND:20270717T010000Z
+SUMMARY:⚽ Vencedor do jogo 49 x Vencedor do jogo 50 (Belo Horizonte)
+LOCATION:Estádio Mineirão\, Belo Horizonte
+DESCRIPTION:Jogo 57 – Quartas de final\nEstádio Mineirão\, Belo Horizo
+ nte\nHorário local: 20:00 (Brasília)\nCopa do Mundo Feminina da FIFA Br
+ asil 2027. Horários sujeitos a alterações.
+END:VEVENT
+END:VCALENDAR

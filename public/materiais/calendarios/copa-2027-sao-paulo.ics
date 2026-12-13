@@ -1,0 +1,120 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Copa Feminina 2027//PT-BR//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Copa 2027 – São Paulo (Arena Itaquera)
+X-WR-TIMEZONE:America/Sao_Paulo
+COLOR:#D93025
+X-APPLE-CALENDAR-COLOR:#D93025
+BEGIN:VEVENT
+UID:copa2027-jogo4@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270625T190000Z
+DTEND:20270625T210000Z
+SUMMARY:⚽ Inglaterra x Marrocos (São Paulo)
+LOCATION:Arena Itaquera\, São Paulo
+DESCRIPTION:Jogo 4 – Fase de grupos – Grupo B\nArena Itaquera\, São P
+ aulo\nHorário local: 16:00 (Brasília)\nCopa do Mundo Feminina da FIFA B
+ rasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo12@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270627T210000Z
+DTEND:20270627T230000Z
+SUMMARY:⚽ Camarões x Jamaica (São Paulo)
+LOCATION:Arena Itaquera\, São Paulo
+DESCRIPTION:Jogo 12 – Fase de grupos – Grupo F\nArena Itaquera\, São 
+ Paulo\nHorário local: 18:00 (Brasília)\nCopa do Mundo Feminina da FIFA 
+ Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo18@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270629T230000Z
+DTEND:20270630T010000Z
+SUMMARY:⚽ Brasil x RPD da Coreia (São Paulo)
+LOCATION:Arena Itaquera\, São Paulo
+DESCRIPTION:Jogo 18 – Fase de grupos – Grupo A\nArena Itaquera\, São 
+ Paulo\nHorário local: 20:00 (Brasília)\nCopa do Mundo Feminina da FIFA 
+ Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo24@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270701T200000Z
+DTEND:20270701T220000Z
+SUMMARY:⚽ Canadá x Itália (São Paulo)
+LOCATION:Arena Itaquera\, São Paulo
+DESCRIPTION:Jogo 24 – Fase de grupos – Grupo D\nArena Itaquera\, São 
+ Paulo\nHorário local: 17:00 (Brasília)\nCopa do Mundo Feminina da FIFA 
+ Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo32@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270704T190000Z
+DTEND:20270704T210000Z
+SUMMARY:⚽ Estados Unidos x Irlanda (São Paulo)
+LOCATION:Arena Itaquera\, São Paulo
+DESCRIPTION:Jogo 32 – Fase de grupos – Grupo H\nArena Itaquera\, São 
+ Paulo\nHorário local: 16:00 (Brasília)\nCopa do Mundo Feminina da FIFA 
+ Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo46@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270708T190000Z
+DTEND:20270708T210000Z
+SUMMARY:⚽ Argélia x Japão (São Paulo)
+LOCATION:Arena Itaquera\, São Paulo
+DESCRIPTION:Jogo 46 – Fase de grupos – Grupo G\nArena Itaquera\, São 
+ Paulo\nHorário local: 16:00 (Brasília)\nCopa do Mundo Feminina da FIFA 
+ Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo52@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270711T200000Z
+DTEND:20270711T220000Z
+SUMMARY:⚽ 1º do Grupo D x 2º do Grupo C (São Paulo)
+LOCATION:Arena Itaquera\, São Paulo
+DESCRIPTION:Jogo 52 – Oitavas de final\nArena Itaquera\, São Paulo\nHor
+ ário local: 17:00 (Brasília)\nCopa do Mundo Feminina da FIFA Brasil 202
+ 7. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo60@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270717T160000Z
+DTEND:20270717T180000Z
+SUMMARY:⚽ Vencedor do jogo 55 x Vencedor do jogo 56 (São Paulo)
+LOCATION:Arena Itaquera\, São Paulo
+DESCRIPTION:Jogo 60 – Quartas de final\nArena Itaquera\, São Paulo\nHor
+ ário local: 13:00 (Brasília)\nCopa do Mundo Feminina da FIFA Brasil 202
+ 7. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo61@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270720T190000Z
+DTEND:20270720T210000Z
+SUMMARY:⚽ Vencedor do jogo 57 x Vencedor do jogo 58 (São Paulo)
+LOCATION:Arena Itaquera\, São Paulo
+DESCRIPTION:Jogo 61 – Semifinal\nArena Itaquera\, São Paulo\nHorário l
+ ocal: 16:00 (Brasília)\nCopa do Mundo Feminina da FIFA Brasil 2027. Hor
+ ários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo63@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270724T190000Z
+DTEND:20270724T210000Z
+SUMMARY:⚽ Disputa do bronze (São Paulo)
+LOCATION:Arena Itaquera\, São Paulo
+DESCRIPTION:Jogo 63 – Disputa do bronze\nArena Itaquera\, São Paulo\nHo
+ rário local: 16:00 (Brasília)\nCopa do Mundo Feminina da FIFA Brasil 20
+ 27. Horários sujeitos a alterações.
+END:VEVENT
+END:VCALENDAR

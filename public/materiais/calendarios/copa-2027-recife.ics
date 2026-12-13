@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Copa Feminina 2027//PT-BR//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Copa 2027 – Recife (Arena de Pernambuco)
+X-WR-TIMEZONE:America/Sao_Paulo
+COLOR:#E67C9B
+X-APPLE-CALENDAR-COLOR:#E67C9B
+BEGIN:VEVENT
+UID:copa2027-jogo9@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270627T153000Z
+DTEND:20270627T173000Z
+SUMMARY:⚽ Alemanha x HAI/GHA (a definir) (Recife)
+LOCATION:Arena de Pernambuco\, Recife
+DESCRIPTION:Jogo 9 – Fase de grupos – Grupo E\nArena de Pernambuco\, R
+ ecife\nHorário local: 12:30 (Brasília)\nCopa do Mundo Feminina da FIFA 
+ Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo17@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270629T160000Z
+DTEND:20270629T180000Z
+SUMMARY:⚽ AUT/SLV (a definir) x Nova Zelândia (Recife)
+LOCATION:Arena de Pernambuco\, Recife
+DESCRIPTION:Jogo 17 – Fase de grupos – Grupo A\nArena de Pernambuco\, 
+ Recife\nHorário local: 13:00 (Brasília)\nCopa do Mundo Feminina da FIFA
+  Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo23@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270701T230000Z
+DTEND:20270702T010000Z
+SUMMARY:⚽ VEN/RSA (a definir) x China (Recife)
+LOCATION:Arena de Pernambuco\, Recife
+DESCRIPTION:Jogo 23 – Fase de grupos – Grupo D\nArena de Pernambuco\, 
+ Recife\nHorário local: 20:00 (Brasília)\nCopa do Mundo Feminina da FIFA
+  Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo29@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270703T160000Z
+DTEND:20270703T180000Z
+SUMMARY:⚽ Argélia x México (Recife)
+LOCATION:Arena de Pernambuco\, Recife
+DESCRIPTION:Jogo 29 – Fase de grupos – Grupo G\nArena de Pernambuco\, 
+ Recife\nHorário local: 13:00 (Brasília)\nCopa do Mundo Feminina da FIFA
+  Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo35@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270705T190000Z
+DTEND:20270705T210000Z
+SUMMARY:⚽ Marrocos x Colômbia (Recife)
+LOCATION:Arena de Pernambuco\, Recife
+DESCRIPTION:Jogo 35 – Fase de grupos – Grupo B\nArena de Pernambuco\, 
+ Recife\nHorário local: 16:00 (Brasília)\nCopa do Mundo Feminina da FIFA
+  Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo41@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270707T170000Z
+DTEND:20270707T190000Z
+SUMMARY:⚽ HAI/GHA (a definir) x Coreia do Sul (Recife)
+LOCATION:Arena de Pernambuco\, Recife
+DESCRIPTION:Jogo 41 – Fase de grupos – Grupo E\nArena de Pernambuco\, 
+ Recife\nHorário local: 14:00 (Brasília)\nCopa do Mundo Feminina da FIFA
+  Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo50@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270710T190000Z
+DTEND:20270710T210000Z
+SUMMARY:⚽ 1º do Grupo C x 2º do Grupo D (Recife)
+LOCATION:Arena de Pernambuco\, Recife
+DESCRIPTION:Jogo 50 – Oitavas de final\nArena de Pernambuco\, Recife\nHo
+ rário local: 16:00 (Brasília)\nCopa do Mundo Feminina da FIFA Brasil 20
+ 27. Horários sujeitos a alterações.
+END:VEVENT
+END:VCALENDAR

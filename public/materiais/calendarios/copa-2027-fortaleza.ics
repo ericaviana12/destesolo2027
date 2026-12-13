@@ -1,0 +1,109 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Copa Feminina 2027//PT-BR//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Copa 2027 – Fortaleza (Arena Castelão)
+X-WR-TIMEZONE:America/Sao_Paulo
+COLOR:#F4511E
+X-APPLE-CALENDAR-COLOR:#F4511E
+BEGIN:VEVENT
+UID:copa2027-jogo7@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270626T153000Z
+DTEND:20270626T173000Z
+SUMMARY:⚽ Itália x VEN/RSA (a definir) (Fortaleza)
+LOCATION:Arena Castelão\, Fortaleza
+DESCRIPTION:Jogo 7 – Fase de grupos – Grupo D\nArena Castelão\, Forta
+ leza\nHorário local: 12:30 (Brasília)\nCopa do Mundo Feminina da FIFA B
+ rasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo13@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270628T180000Z
+DTEND:20270628T200000Z
+SUMMARY:⚽ Países Baixos x Argélia (Fortaleza)
+LOCATION:Arena Castelão\, Fortaleza
+DESCRIPTION:Jogo 13 – Fase de grupos – Grupo G\nArena Castelão\, Fort
+ aleza\nHorário local: 15:00 (Brasília)\nCopa do Mundo Feminina da FIFA 
+ Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo25@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270702T190000Z
+DTEND:20270702T210000Z
+SUMMARY:⚽ Alemanha x Coreia do Sul (Fortaleza)
+LOCATION:Arena Castelão\, Fortaleza
+DESCRIPTION:Jogo 25 – Fase de grupos – Grupo E\nArena Castelão\, Fort
+ aleza\nHorário local: 16:00 (Brasília)\nCopa do Mundo Feminina da FIFA 
+ Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo31@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270704T160000Z
+DTEND:20270704T180000Z
+SUMMARY:⚽ Suécia x Filipinas (Fortaleza)
+LOCATION:Arena Castelão\, Fortaleza
+DESCRIPTION:Jogo 31 – Fase de grupos – Grupo H\nArena Castelão\, Fort
+ aleza\nHorário local: 13:00 (Brasília)\nCopa do Mundo Feminina da FIFA 
+ Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo39@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270706T230000Z
+DTEND:20270707T010000Z
+SUMMARY:⚽ VEN/RSA (a definir) x Canadá (Fortaleza)
+LOCATION:Arena Castelão\, Fortaleza
+DESCRIPTION:Jogo 39 – Fase de grupos – Grupo D\nArena Castelão\, Fort
+ aleza\nHorário local: 20:00 (Brasília)\nCopa do Mundo Feminina da FIFA 
+ Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo45@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270708T190000Z
+DTEND:20270708T210000Z
+SUMMARY:⚽ México x Países Baixos (Fortaleza)
+LOCATION:Arena Castelão\, Fortaleza
+DESCRIPTION:Jogo 45 – Fase de grupos – Grupo G\nArena Castelão\, Fort
+ aleza\nHorário local: 16:00 (Brasília)\nCopa do Mundo Feminina da FIFA 
+ Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo49@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270710T230000Z
+DTEND:20270711T010000Z
+SUMMARY:⚽ 1º do Grupo A x 2º do Grupo B (Fortaleza)
+LOCATION:Arena Castelão\, Fortaleza
+DESCRIPTION:Jogo 49 – Oitavas de final\nArena Castelão\, Fortaleza\nHor
+ ário local: 20:00 (Brasília)\nCopa do Mundo Feminina da FIFA Brasil 202
+ 7. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo55@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270713T170000Z
+DTEND:20270713T190000Z
+SUMMARY:⚽ 1º do Grupo F x 2º do Grupo E (Fortaleza)
+LOCATION:Arena Castelão\, Fortaleza
+DESCRIPTION:Jogo 55 – Oitavas de final\nArena Castelão\, Fortaleza\nHor
+ ário local: 14:00 (Brasília)\nCopa do Mundo Feminina da FIFA Brasil 202
+ 7. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo59@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270717T200000Z
+DTEND:20270717T220000Z
+SUMMARY:⚽ Vencedor do jogo 51 x Vencedor do jogo 52 (Fortaleza)
+LOCATION:Arena Castelão\, Fortaleza
+DESCRIPTION:Jogo 59 – Quartas de final\nArena Castelão\, Fortaleza\nHor
+ ário local: 17:00 (Brasília)\nCopa do Mundo Feminina da FIFA Brasil 202
+ 7. Horários sujeitos a alterações.
+END:VEVENT
+END:VCALENDAR

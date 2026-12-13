@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Copa Feminina 2027//PT-BR//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Copa 2027 – Salvador (Arena Fonte Nova)
+X-WR-TIMEZONE:America/Sao_Paulo
+COLOR:#039BE5
+X-APPLE-CALENDAR-COLOR:#039BE5
+BEGIN:VEVENT
+UID:copa2027-jogo2@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270625T230000Z
+DTEND:20270626T010000Z
+SUMMARY:⚽ RPD da Coreia x AUT/SLV (a definir) (Salvador)
+LOCATION:Arena Fonte Nova\, Salvador
+DESCRIPTION:Jogo 2 – Fase de grupos – Grupo A\nArena Fonte Nova\, Salv
+ ador\nHorário local: 20:00 (Brasília)\nCopa do Mundo Feminina da FIFA B
+ rasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo11@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270627T183000Z
+DTEND:20270627T203000Z
+SUMMARY:⚽ França x Islândia (Salvador)
+LOCATION:Arena Fonte Nova\, Salvador
+DESCRIPTION:Jogo 11 – Fase de grupos – Grupo F\nArena Fonte Nova\, Sal
+ vador\nHorário local: 15:30 (Brasília)\nCopa do Mundo Feminina da FIFA 
+ Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo16@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270629T190000Z
+DTEND:20270629T210000Z
+SUMMARY:⚽ Irlanda x Suécia (Salvador)
+LOCATION:Arena Fonte Nova\, Salvador
+DESCRIPTION:Jogo 16 – Fase de grupos – Grupo H\nArena Fonte Nova\, Sal
+ vador\nHorário local: 16:00 (Brasília)\nCopa do Mundo Feminina da FIFA 
+ Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo26@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270702T220000Z
+DTEND:20270703T000000Z
+SUMMARY:⚽ Noruega x HAI/GHA (a definir) (Salvador)
+LOCATION:Arena Fonte Nova\, Salvador
+DESCRIPTION:Jogo 26 – Fase de grupos – Grupo E\nArena Fonte Nova\, Sal
+ vador\nHorário local: 19:00 (Brasília)\nCopa do Mundo Feminina da FIFA 
+ Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo33@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270704T220000Z
+DTEND:20270705T000000Z
+SUMMARY:⚽ Nova Zelândia x RPD da Coreia (Salvador)
+LOCATION:Arena Fonte Nova\, Salvador
+DESCRIPTION:Jogo 33 – Fase de grupos – Grupo A\nArena Fonte Nova\, Sal
+ vador\nHorário local: 19:00 (Brasília)\nCopa do Mundo Feminina da FIFA 
+ Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo43@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270707T200000Z
+DTEND:20270707T220000Z
+SUMMARY:⚽ Islândia x Camarões (Salvador)
+LOCATION:Arena Fonte Nova\, Salvador
+DESCRIPTION:Jogo 43 – Fase de grupos – Grupo F\nArena Fonte Nova\, Sal
+ vador\nHorário local: 17:00 (Brasília)\nCopa do Mundo Feminina da FIFA 
+ Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo54@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270712T230000Z
+DTEND:20270713T010000Z
+SUMMARY:⚽ 1º do Grupo G x 2º do Grupo H (Salvador)
+LOCATION:Arena Fonte Nova\, Salvador
+DESCRIPTION:Jogo 54 – Oitavas de final\nArena Fonte Nova\, Salvador\nHor
+ ário local: 20:00 (Brasília)\nCopa do Mundo Feminina da FIFA Brasil 202
+ 7. Horários sujeitos a alterações.
+END:VEVENT
+END:VCALENDAR

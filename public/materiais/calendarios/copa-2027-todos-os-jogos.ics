@@ -1,0 +1,714 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Copa Feminina 2027//PT-BR//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Copa Feminina 2027 – Todos os jogos
+X-WR-TIMEZONE:America/Sao_Paulo
+COLOR:#6A3FA0
+X-APPLE-CALENDAR-COLOR:#6A3FA0
+BEGIN:VEVENT
+UID:copa2027-jogo1@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270624T190000Z
+DTEND:20270624T210000Z
+SUMMARY:⚽ Brasil x Nova Zelândia (Rio de Janeiro)
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+DESCRIPTION:Jogo 1 – Fase de grupos – Grupo A\nEstádio do Maracanã\,
+  Rio de Janeiro\nHorário local: 16:00 (Brasília)\nCopa do Mundo Feminin
+ a da FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo2@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270625T230000Z
+DTEND:20270626T010000Z
+SUMMARY:⚽ RPD da Coreia x AUT/SLV (a definir) (Salvador)
+LOCATION:Arena Fonte Nova\, Salvador
+DESCRIPTION:Jogo 2 – Fase de grupos – Grupo A\nArena Fonte Nova\, Salv
+ ador\nHorário local: 20:00 (Brasília)\nCopa do Mundo Feminina da FIFA B
+ rasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo3@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270625T160000Z
+DTEND:20270625T180000Z
+SUMMARY:⚽ Colômbia x Dinamarca (Brasília)
+LOCATION:Estádio Nacional\, Brasília
+DESCRIPTION:Jogo 3 – Fase de grupos – Grupo B\nEstádio Nacional\, Bra
+ sília\nHorário local: 13:00 (Brasília)\nCopa do Mundo Feminina da FIFA
+  Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo4@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270625T190000Z
+DTEND:20270625T210000Z
+SUMMARY:⚽ Inglaterra x Marrocos (São Paulo)
+LOCATION:Arena Itaquera\, São Paulo
+DESCRIPTION:Jogo 4 – Fase de grupos – Grupo B\nArena Itaquera\, São P
+ aulo\nHorário local: 16:00 (Brasília)\nCopa do Mundo Feminina da FIFA B
+ rasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo5@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270626T180000Z
+DTEND:20270626T200000Z
+SUMMARY:⚽ Espanha x Austrália (Belo Horizonte)
+LOCATION:Estádio Mineirão\, Belo Horizonte
+DESCRIPTION:Jogo 5 – Fase de grupos – Grupo C\nEstádio Mineirão\, Be
+ lo Horizonte\nHorário local: 15:00 (Brasília)\nCopa do Mundo Feminina d
+ a FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo6@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270626T210000Z
+DTEND:20270626T230000Z
+SUMMARY:⚽ Malaui x Argentina (Porto Alegre)
+LOCATION:Estádio Beira-Rio\, Porto Alegre
+DESCRIPTION:Jogo 6 – Fase de grupos – Grupo C\nEstádio Beira-Rio\, Po
+ rto Alegre\nHorário local: 18:00 (Brasília)\nCopa do Mundo Feminina da 
+ FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo7@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270626T153000Z
+DTEND:20270626T173000Z
+SUMMARY:⚽ Itália x VEN/RSA (a definir) (Fortaleza)
+LOCATION:Arena Castelão\, Fortaleza
+DESCRIPTION:Jogo 7 – Fase de grupos – Grupo D\nArena Castelão\, Forta
+ leza\nHorário local: 12:30 (Brasília)\nCopa do Mundo Feminina da FIFA B
+ rasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo8@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270627T000000Z
+DTEND:20270627T020000Z
+SUMMARY:⚽ Canadá x China (Rio de Janeiro)
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+DESCRIPTION:Jogo 8 – Fase de grupos – Grupo D\nEstádio do Maracanã\,
+  Rio de Janeiro\nHorário local: 21:00 (Brasília)\nCopa do Mundo Feminin
+ a da FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo9@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270627T153000Z
+DTEND:20270627T173000Z
+SUMMARY:⚽ Alemanha x HAI/GHA (a definir) (Recife)
+LOCATION:Arena de Pernambuco\, Recife
+DESCRIPTION:Jogo 9 – Fase de grupos – Grupo E\nArena de Pernambuco\, R
+ ecife\nHorário local: 12:30 (Brasília)\nCopa do Mundo Feminina da FIFA 
+ Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo10@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270628T000000Z
+DTEND:20270628T020000Z
+SUMMARY:⚽ Coreia do Sul x Noruega (Brasília)
+LOCATION:Estádio Nacional\, Brasília
+DESCRIPTION:Jogo 10 – Fase de grupos – Grupo E\nEstádio Nacional\, Br
+ asília\nHorário local: 21:00 (Brasília)\nCopa do Mundo Feminina da FIF
+ A Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo11@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270627T183000Z
+DTEND:20270627T203000Z
+SUMMARY:⚽ França x Islândia (Salvador)
+LOCATION:Arena Fonte Nova\, Salvador
+DESCRIPTION:Jogo 11 – Fase de grupos – Grupo F\nArena Fonte Nova\, Sal
+ vador\nHorário local: 15:30 (Brasília)\nCopa do Mundo Feminina da FIFA 
+ Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo12@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270627T210000Z
+DTEND:20270627T230000Z
+SUMMARY:⚽ Camarões x Jamaica (São Paulo)
+LOCATION:Arena Itaquera\, São Paulo
+DESCRIPTION:Jogo 12 – Fase de grupos – Grupo F\nArena Itaquera\, São 
+ Paulo\nHorário local: 18:00 (Brasília)\nCopa do Mundo Feminina da FIFA 
+ Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo13@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270628T180000Z
+DTEND:20270628T200000Z
+SUMMARY:⚽ Países Baixos x Argélia (Fortaleza)
+LOCATION:Arena Castelão\, Fortaleza
+DESCRIPTION:Jogo 13 – Fase de grupos – Grupo G\nArena Castelão\, Fort
+ aleza\nHorário local: 15:00 (Brasília)\nCopa do Mundo Feminina da FIFA 
+ Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo14@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270628T210000Z
+DTEND:20270628T230000Z
+SUMMARY:⚽ Japão x México (Belo Horizonte)
+LOCATION:Estádio Mineirão\, Belo Horizonte
+DESCRIPTION:Jogo 14 – Fase de grupos – Grupo G\nEstádio Mineirão\, B
+ elo Horizonte\nHorário local: 18:00 (Brasília)\nCopa do Mundo Feminina 
+ da FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo15@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270629T000000Z
+DTEND:20270629T020000Z
+SUMMARY:⚽ Estados Unidos x Filipinas (Porto Alegre)
+LOCATION:Estádio Beira-Rio\, Porto Alegre
+DESCRIPTION:Jogo 15 – Fase de grupos – Grupo H\nEstádio Beira-Rio\, P
+ orto Alegre\nHorário local: 21:00 (Brasília)\nCopa do Mundo Feminina da
+  FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo16@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270629T190000Z
+DTEND:20270629T210000Z
+SUMMARY:⚽ Irlanda x Suécia (Salvador)
+LOCATION:Arena Fonte Nova\, Salvador
+DESCRIPTION:Jogo 16 – Fase de grupos – Grupo H\nArena Fonte Nova\, Sal
+ vador\nHorário local: 16:00 (Brasília)\nCopa do Mundo Feminina da FIFA 
+ Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo17@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270629T160000Z
+DTEND:20270629T180000Z
+SUMMARY:⚽ AUT/SLV (a definir) x Nova Zelândia (Recife)
+LOCATION:Arena de Pernambuco\, Recife
+DESCRIPTION:Jogo 17 – Fase de grupos – Grupo A\nArena de Pernambuco\, 
+ Recife\nHorário local: 13:00 (Brasília)\nCopa do Mundo Feminina da FIFA
+  Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo18@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270629T230000Z
+DTEND:20270630T010000Z
+SUMMARY:⚽ Brasil x RPD da Coreia (São Paulo)
+LOCATION:Arena Itaquera\, São Paulo
+DESCRIPTION:Jogo 18 – Fase de grupos – Grupo A\nArena Itaquera\, São 
+ Paulo\nHorário local: 20:00 (Brasília)\nCopa do Mundo Feminina da FIFA 
+ Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo19@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270630T210000Z
+DTEND:20270630T230000Z
+SUMMARY:⚽ Inglaterra x Colômbia (Belo Horizonte)
+LOCATION:Estádio Mineirão\, Belo Horizonte
+DESCRIPTION:Jogo 19 – Fase de grupos – Grupo B\nEstádio Mineirão\, B
+ elo Horizonte\nHorário local: 18:00 (Brasília)\nCopa do Mundo Feminina 
+ da FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo20@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270630T180000Z
+DTEND:20270630T200000Z
+SUMMARY:⚽ Dinamarca x Marrocos (Porto Alegre)
+LOCATION:Estádio Beira-Rio\, Porto Alegre
+DESCRIPTION:Jogo 20 – Fase de grupos – Grupo B\nEstádio Beira-Rio\, P
+ orto Alegre\nHorário local: 15:00 (Brasília)\nCopa do Mundo Feminina da
+  FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo21@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270701T000000Z
+DTEND:20270701T020000Z
+SUMMARY:⚽ Argentina x Austrália (Rio de Janeiro)
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+DESCRIPTION:Jogo 21 – Fase de grupos – Grupo C\nEstádio do Maracanã\
+ , Rio de Janeiro\nHorário local: 21:00 (Brasília)\nCopa do Mundo Femini
+ na da FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo22@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270701T170000Z
+DTEND:20270701T190000Z
+SUMMARY:⚽ Espanha x Malaui (Brasília)
+LOCATION:Estádio Nacional\, Brasília
+DESCRIPTION:Jogo 22 – Fase de grupos – Grupo C\nEstádio Nacional\, Br
+ asília\nHorário local: 14:00 (Brasília)\nCopa do Mundo Feminina da FIF
+ A Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo23@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270701T230000Z
+DTEND:20270702T010000Z
+SUMMARY:⚽ VEN/RSA (a definir) x China (Recife)
+LOCATION:Arena de Pernambuco\, Recife
+DESCRIPTION:Jogo 23 – Fase de grupos – Grupo D\nArena de Pernambuco\, 
+ Recife\nHorário local: 20:00 (Brasília)\nCopa do Mundo Feminina da FIFA
+  Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo24@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270701T200000Z
+DTEND:20270701T220000Z
+SUMMARY:⚽ Canadá x Itália (São Paulo)
+LOCATION:Arena Itaquera\, São Paulo
+DESCRIPTION:Jogo 24 – Fase de grupos – Grupo D\nArena Itaquera\, São 
+ Paulo\nHorário local: 17:00 (Brasília)\nCopa do Mundo Feminina da FIFA 
+ Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo25@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270702T190000Z
+DTEND:20270702T210000Z
+SUMMARY:⚽ Alemanha x Coreia do Sul (Fortaleza)
+LOCATION:Arena Castelão\, Fortaleza
+DESCRIPTION:Jogo 25 – Fase de grupos – Grupo E\nArena Castelão\, Fort
+ aleza\nHorário local: 16:00 (Brasília)\nCopa do Mundo Feminina da FIFA 
+ Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo26@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270702T220000Z
+DTEND:20270703T000000Z
+SUMMARY:⚽ Noruega x HAI/GHA (a definir) (Salvador)
+LOCATION:Arena Fonte Nova\, Salvador
+DESCRIPTION:Jogo 26 – Fase de grupos – Grupo E\nArena Fonte Nova\, Sal
+ vador\nHorário local: 19:00 (Brasília)\nCopa do Mundo Feminina da FIFA 
+ Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo27@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270702T160000Z
+DTEND:20270702T180000Z
+SUMMARY:⚽ Jamaica x Islândia (Belo Horizonte)
+LOCATION:Estádio Mineirão\, Belo Horizonte
+DESCRIPTION:Jogo 27 – Fase de grupos – Grupo F\nEstádio Mineirão\, B
+ elo Horizonte\nHorário local: 13:00 (Brasília)\nCopa do Mundo Feminina 
+ da FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo28@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270703T190000Z
+DTEND:20270703T210000Z
+SUMMARY:⚽ França x Camarões (Porto Alegre)
+LOCATION:Estádio Beira-Rio\, Porto Alegre
+DESCRIPTION:Jogo 28 – Fase de grupos – Grupo F\nEstádio Beira-Rio\, P
+ orto Alegre\nHorário local: 16:00 (Brasília)\nCopa do Mundo Feminina da
+  FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo29@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270703T160000Z
+DTEND:20270703T180000Z
+SUMMARY:⚽ Argélia x México (Recife)
+LOCATION:Arena de Pernambuco\, Recife
+DESCRIPTION:Jogo 29 – Fase de grupos – Grupo G\nArena de Pernambuco\, 
+ Recife\nHorário local: 13:00 (Brasília)\nCopa do Mundo Feminina da FIFA
+  Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo30@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270703T230000Z
+DTEND:20270704T010000Z
+SUMMARY:⚽ Japão x Países Baixos (Rio de Janeiro)
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+DESCRIPTION:Jogo 30 – Fase de grupos – Grupo G\nEstádio do Maracanã\
+ , Rio de Janeiro\nHorário local: 20:00 (Brasília)\nCopa do Mundo Femini
+ na da FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo31@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270704T160000Z
+DTEND:20270704T180000Z
+SUMMARY:⚽ Suécia x Filipinas (Fortaleza)
+LOCATION:Arena Castelão\, Fortaleza
+DESCRIPTION:Jogo 31 – Fase de grupos – Grupo H\nArena Castelão\, Fort
+ aleza\nHorário local: 13:00 (Brasília)\nCopa do Mundo Feminina da FIFA 
+ Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo32@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270704T190000Z
+DTEND:20270704T210000Z
+SUMMARY:⚽ Estados Unidos x Irlanda (São Paulo)
+LOCATION:Arena Itaquera\, São Paulo
+DESCRIPTION:Jogo 32 – Fase de grupos – Grupo H\nArena Itaquera\, São 
+ Paulo\nHorário local: 16:00 (Brasília)\nCopa do Mundo Feminina da FIFA 
+ Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo33@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270704T220000Z
+DTEND:20270705T000000Z
+SUMMARY:⚽ Nova Zelândia x RPD da Coreia (Salvador)
+LOCATION:Arena Fonte Nova\, Salvador
+DESCRIPTION:Jogo 33 – Fase de grupos – Grupo A\nArena Fonte Nova\, Sal
+ vador\nHorário local: 19:00 (Brasília)\nCopa do Mundo Feminina da FIFA 
+ Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo34@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270704T220000Z
+DTEND:20270705T000000Z
+SUMMARY:⚽ AUT/SLV (a definir) x Brasil (Brasília)
+LOCATION:Estádio Nacional\, Brasília
+DESCRIPTION:Jogo 34 – Fase de grupos – Grupo A\nEstádio Nacional\, Br
+ asília\nHorário local: 19:00 (Brasília)\nCopa do Mundo Feminina da FIF
+ A Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo35@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270705T190000Z
+DTEND:20270705T210000Z
+SUMMARY:⚽ Marrocos x Colômbia (Recife)
+LOCATION:Arena de Pernambuco\, Recife
+DESCRIPTION:Jogo 35 – Fase de grupos – Grupo B\nArena de Pernambuco\, 
+ Recife\nHorário local: 16:00 (Brasília)\nCopa do Mundo Feminina da FIFA
+  Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo36@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270705T190000Z
+DTEND:20270705T210000Z
+SUMMARY:⚽ Dinamarca x Inglaterra (Rio de Janeiro)
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+DESCRIPTION:Jogo 36 – Fase de grupos – Grupo B\nEstádio do Maracanã\
+ , Rio de Janeiro\nHorário local: 16:00 (Brasília)\nCopa do Mundo Femini
+ na da FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo37@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270705T220000Z
+DTEND:20270706T000000Z
+SUMMARY:⚽ Argentina x Espanha (Belo Horizonte)
+LOCATION:Estádio Mineirão\, Belo Horizonte
+DESCRIPTION:Jogo 37 – Fase de grupos – Grupo C\nEstádio Mineirão\, B
+ elo Horizonte\nHorário local: 19:00 (Brasília)\nCopa do Mundo Feminina 
+ da FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo38@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270705T220000Z
+DTEND:20270706T000000Z
+SUMMARY:⚽ Austrália x Malaui (Porto Alegre)
+LOCATION:Estádio Beira-Rio\, Porto Alegre
+DESCRIPTION:Jogo 38 – Fase de grupos – Grupo C\nEstádio Beira-Rio\, P
+ orto Alegre\nHorário local: 19:00 (Brasília)\nCopa do Mundo Feminina da
+  FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo39@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270706T230000Z
+DTEND:20270707T010000Z
+SUMMARY:⚽ VEN/RSA (a definir) x Canadá (Fortaleza)
+LOCATION:Arena Castelão\, Fortaleza
+DESCRIPTION:Jogo 39 – Fase de grupos – Grupo D\nArena Castelão\, Fort
+ aleza\nHorário local: 20:00 (Brasília)\nCopa do Mundo Feminina da FIFA 
+ Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo40@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270706T230000Z
+DTEND:20270707T010000Z
+SUMMARY:⚽ China x Itália (Brasília)
+LOCATION:Estádio Nacional\, Brasília
+DESCRIPTION:Jogo 40 – Fase de grupos – Grupo D\nEstádio Nacional\, Br
+ asília\nHorário local: 20:00 (Brasília)\nCopa do Mundo Feminina da FIF
+ A Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo41@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270707T170000Z
+DTEND:20270707T190000Z
+SUMMARY:⚽ HAI/GHA (a definir) x Coreia do Sul (Recife)
+LOCATION:Arena de Pernambuco\, Recife
+DESCRIPTION:Jogo 41 – Fase de grupos – Grupo E\nArena de Pernambuco\, 
+ Recife\nHorário local: 14:00 (Brasília)\nCopa do Mundo Feminina da FIFA
+  Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo42@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270707T170000Z
+DTEND:20270707T190000Z
+SUMMARY:⚽ Noruega x Alemanha (Belo Horizonte)
+LOCATION:Estádio Mineirão\, Belo Horizonte
+DESCRIPTION:Jogo 42 – Fase de grupos – Grupo E\nEstádio Mineirão\, B
+ elo Horizonte\nHorário local: 14:00 (Brasília)\nCopa do Mundo Feminina 
+ da FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo43@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270707T200000Z
+DTEND:20270707T220000Z
+SUMMARY:⚽ Islândia x Camarões (Salvador)
+LOCATION:Arena Fonte Nova\, Salvador
+DESCRIPTION:Jogo 43 – Fase de grupos – Grupo F\nArena Fonte Nova\, Sal
+ vador\nHorário local: 17:00 (Brasília)\nCopa do Mundo Feminina da FIFA 
+ Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo44@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270707T200000Z
+DTEND:20270707T220000Z
+SUMMARY:⚽ Jamaica x França (Rio de Janeiro)
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+DESCRIPTION:Jogo 44 – Fase de grupos – Grupo F\nEstádio do Maracanã\
+ , Rio de Janeiro\nHorário local: 17:00 (Brasília)\nCopa do Mundo Femini
+ na da FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo45@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270708T190000Z
+DTEND:20270708T210000Z
+SUMMARY:⚽ México x Países Baixos (Fortaleza)
+LOCATION:Arena Castelão\, Fortaleza
+DESCRIPTION:Jogo 45 – Fase de grupos – Grupo G\nArena Castelão\, Fort
+ aleza\nHorário local: 16:00 (Brasília)\nCopa do Mundo Feminina da FIFA 
+ Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo46@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270708T190000Z
+DTEND:20270708T210000Z
+SUMMARY:⚽ Argélia x Japão (São Paulo)
+LOCATION:Arena Itaquera\, São Paulo
+DESCRIPTION:Jogo 46 – Fase de grupos – Grupo G\nArena Itaquera\, São 
+ Paulo\nHorário local: 16:00 (Brasília)\nCopa do Mundo Feminina da FIFA 
+ Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo47@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270709T000000Z
+DTEND:20270709T020000Z
+SUMMARY:⚽ Suécia x Estados Unidos (Brasília)
+LOCATION:Estádio Nacional\, Brasília
+DESCRIPTION:Jogo 47 – Fase de grupos – Grupo H\nEstádio Nacional\, Br
+ asília\nHorário local: 21:00 (Brasília)\nCopa do Mundo Feminina da FIF
+ A Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo48@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270709T000000Z
+DTEND:20270709T020000Z
+SUMMARY:⚽ Filipinas x Irlanda (Porto Alegre)
+LOCATION:Estádio Beira-Rio\, Porto Alegre
+DESCRIPTION:Jogo 48 – Fase de grupos – Grupo H\nEstádio Beira-Rio\, P
+ orto Alegre\nHorário local: 21:00 (Brasília)\nCopa do Mundo Feminina da
+  FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo49@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270710T230000Z
+DTEND:20270711T010000Z
+SUMMARY:⚽ 1º do Grupo A x 2º do Grupo B (Fortaleza)
+LOCATION:Arena Castelão\, Fortaleza
+DESCRIPTION:Jogo 49 – Oitavas de final\nArena Castelão\, Fortaleza\nHor
+ ário local: 20:00 (Brasília)\nCopa do Mundo Feminina da FIFA Brasil 202
+ 7. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo50@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270710T190000Z
+DTEND:20270710T210000Z
+SUMMARY:⚽ 1º do Grupo C x 2º do Grupo D (Recife)
+LOCATION:Arena de Pernambuco\, Recife
+DESCRIPTION:Jogo 50 – Oitavas de final\nArena de Pernambuco\, Recife\nHo
+ rário local: 16:00 (Brasília)\nCopa do Mundo Feminina da FIFA Brasil 20
+ 27. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo51@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270711T160000Z
+DTEND:20270711T180000Z
+SUMMARY:⚽ 1º do Grupo B x 2º do Grupo A (Belo Horizonte)
+LOCATION:Estádio Mineirão\, Belo Horizonte
+DESCRIPTION:Jogo 51 – Oitavas de final\nEstádio Mineirão\, Belo Horizo
+ nte\nHorário local: 13:00 (Brasília)\nCopa do Mundo Feminina da FIFA Br
+ asil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo52@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270711T200000Z
+DTEND:20270711T220000Z
+SUMMARY:⚽ 1º do Grupo D x 2º do Grupo C (São Paulo)
+LOCATION:Arena Itaquera\, São Paulo
+DESCRIPTION:Jogo 52 – Oitavas de final\nArena Itaquera\, São Paulo\nHor
+ ário local: 17:00 (Brasília)\nCopa do Mundo Feminina da FIFA Brasil 202
+ 7. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo53@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270712T190000Z
+DTEND:20270712T210000Z
+SUMMARY:⚽ 1º do Grupo E x 2º do Grupo F (Porto Alegre)
+LOCATION:Estádio Beira-Rio\, Porto Alegre
+DESCRIPTION:Jogo 53 – Oitavas de final\nEstádio Beira-Rio\, Porto Alegr
+ e\nHorário local: 16:00 (Brasília)\nCopa do Mundo Feminina da FIFA Bras
+ il 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo54@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270712T230000Z
+DTEND:20270713T010000Z
+SUMMARY:⚽ 1º do Grupo G x 2º do Grupo H (Salvador)
+LOCATION:Arena Fonte Nova\, Salvador
+DESCRIPTION:Jogo 54 – Oitavas de final\nArena Fonte Nova\, Salvador\nHor
+ ário local: 20:00 (Brasília)\nCopa do Mundo Feminina da FIFA Brasil 202
+ 7. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo55@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270713T170000Z
+DTEND:20270713T190000Z
+SUMMARY:⚽ 1º do Grupo F x 2º do Grupo E (Fortaleza)
+LOCATION:Arena Castelão\, Fortaleza
+DESCRIPTION:Jogo 55 – Oitavas de final\nArena Castelão\, Fortaleza\nHor
+ ário local: 14:00 (Brasília)\nCopa do Mundo Feminina da FIFA Brasil 202
+ 7. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo56@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270713T210000Z
+DTEND:20270713T230000Z
+SUMMARY:⚽ 1º do Grupo H x 2º do Grupo G (Brasília)
+LOCATION:Estádio Nacional\, Brasília
+DESCRIPTION:Jogo 56 – Oitavas de final\nEstádio Nacional\, Brasília\nH
+ orário local: 18:00 (Brasília)\nCopa do Mundo Feminina da FIFA Brasil 2
+ 027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo57@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270716T230000Z
+DTEND:20270717T010000Z
+SUMMARY:⚽ Vencedor do jogo 49 x Vencedor do jogo 50 (Belo Horizonte)
+LOCATION:Estádio Mineirão\, Belo Horizonte
+DESCRIPTION:Jogo 57 – Quartas de final\nEstádio Mineirão\, Belo Horizo
+ nte\nHorário local: 20:00 (Brasília)\nCopa do Mundo Feminina da FIFA Br
+ asil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo58@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270716T190000Z
+DTEND:20270716T210000Z
+SUMMARY:⚽ Vencedor do jogo 53 x Vencedor do jogo 54 (Rio de Janeiro)
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+DESCRIPTION:Jogo 58 – Quartas de final\nEstádio do Maracanã\, Rio de J
+ aneiro\nHorário local: 16:00 (Brasília)\nCopa do Mundo Feminina da FIFA
+  Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo59@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270717T200000Z
+DTEND:20270717T220000Z
+SUMMARY:⚽ Vencedor do jogo 51 x Vencedor do jogo 52 (Fortaleza)
+LOCATION:Arena Castelão\, Fortaleza
+DESCRIPTION:Jogo 59 – Quartas de final\nArena Castelão\, Fortaleza\nHor
+ ário local: 17:00 (Brasília)\nCopa do Mundo Feminina da FIFA Brasil 202
+ 7. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo60@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270717T160000Z
+DTEND:20270717T180000Z
+SUMMARY:⚽ Vencedor do jogo 55 x Vencedor do jogo 56 (São Paulo)
+LOCATION:Arena Itaquera\, São Paulo
+DESCRIPTION:Jogo 60 – Quartas de final\nArena Itaquera\, São Paulo\nHor
+ ário local: 13:00 (Brasília)\nCopa do Mundo Feminina da FIFA Brasil 202
+ 7. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo61@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270720T190000Z
+DTEND:20270720T210000Z
+SUMMARY:⚽ Vencedor do jogo 57 x Vencedor do jogo 58 (São Paulo)
+LOCATION:Arena Itaquera\, São Paulo
+DESCRIPTION:Jogo 61 – Semifinal\nArena Itaquera\, São Paulo\nHorário l
+ ocal: 16:00 (Brasília)\nCopa do Mundo Feminina da FIFA Brasil 2027. Hor
+ ários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo62@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270721T190000Z
+DTEND:20270721T210000Z
+SUMMARY:⚽ Vencedor do jogo 59 x Vencedor do jogo 60 (Rio de Janeiro)
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+DESCRIPTION:Jogo 62 – Semifinal\nEstádio do Maracanã\, Rio de Janeiro\
+ nHorário local: 16:00 (Brasília)\nCopa do Mundo Feminina da FIFA Brasil
+  2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo63@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270724T190000Z
+DTEND:20270724T210000Z
+SUMMARY:⚽ Disputa do bronze (São Paulo)
+LOCATION:Arena Itaquera\, São Paulo
+DESCRIPTION:Jogo 63 – Disputa do bronze\nArena Itaquera\, São Paulo\nHo
+ rário local: 16:00 (Brasília)\nCopa do Mundo Feminina da FIFA Brasil 20
+ 27. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo64@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270725T190000Z
+DTEND:20270725T210000Z
+SUMMARY:⚽ FINAL (Rio de Janeiro)
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+DESCRIPTION:Jogo 64 – Final\nEstádio do Maracanã\, Rio de Janeiro\nHor
+ ário local: 16:00 (Brasília)\nCopa do Mundo Feminina da FIFA Brasil 202
+ 7. Horários sujeitos a alterações.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,109 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Copa Feminina 2027//PT-BR//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Copa 2027 – Rio de Janeiro (Estádio do Maracanã)
+X-WR-TIMEZONE:America/Sao_Paulo
+COLOR:#1F4FBF
+X-APPLE-CALENDAR-COLOR:#1F4FBF
+BEGIN:VEVENT
+UID:copa2027-jogo1@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270624T190000Z
+DTEND:20270624T210000Z
+SUMMARY:⚽ Brasil x Nova Zelândia (Rio de Janeiro)
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+DESCRIPTION:Jogo 1 – Fase de grupos – Grupo A\nEstádio do Maracanã\,
+  Rio de Janeiro\nHorário local: 16:00 (Brasília)\nCopa do Mundo Feminin
+ a da FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo8@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270627T000000Z
+DTEND:20270627T020000Z
+SUMMARY:⚽ Canadá x China (Rio de Janeiro)
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+DESCRIPTION:Jogo 8 – Fase de grupos – Grupo D\nEstádio do Maracanã\,
+  Rio de Janeiro\nHorário local: 21:00 (Brasília)\nCopa do Mundo Feminin
+ a da FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo21@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270701T000000Z
+DTEND:20270701T020000Z
+SUMMARY:⚽ Argentina x Austrália (Rio de Janeiro)
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+DESCRIPTION:Jogo 21 – Fase de grupos – Grupo C\nEstádio do Maracanã\
+ , Rio de Janeiro\nHorário local: 21:00 (Brasília)\nCopa do Mundo Femini
+ na da FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo30@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270703T230000Z
+DTEND:20270704T010000Z
+SUMMARY:⚽ Japão x Países Baixos (Rio de Janeiro)
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+DESCRIPTION:Jogo 30 – Fase de grupos – Grupo G\nEstádio do Maracanã\
+ , Rio de Janeiro\nHorário local: 20:00 (Brasília)\nCopa do Mundo Femini
+ na da FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo36@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270705T190000Z
+DTEND:20270705T210000Z
+SUMMARY:⚽ Dinamarca x Inglaterra (Rio de Janeiro)
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+DESCRIPTION:Jogo 36 – Fase de grupos – Grupo B\nEstádio do Maracanã\
+ , Rio de Janeiro\nHorário local: 16:00 (Brasília)\nCopa do Mundo Femini
+ na da FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo44@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270707T200000Z
+DTEND:20270707T220000Z
+SUMMARY:⚽ Jamaica x França (Rio de Janeiro)
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+DESCRIPTION:Jogo 44 – Fase de grupos – Grupo F\nEstádio do Maracanã\
+ , Rio de Janeiro\nHorário local: 17:00 (Brasília)\nCopa do Mundo Femini
+ na da FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo58@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270716T190000Z
+DTEND:20270716T210000Z
+SUMMARY:⚽ Vencedor do jogo 53 x Vencedor do jogo 54 (Rio de Janeiro)
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+DESCRIPTION:Jogo 58 – Quartas de final\nEstádio do Maracanã\, Rio de J
+ aneiro\nHorário local: 16:00 (Brasília)\nCopa do Mundo Feminina da FIFA
+  Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo62@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270721T190000Z
+DTEND:20270721T210000Z
+SUMMARY:⚽ Vencedor do jogo 59 x Vencedor do jogo 60 (Rio de Janeiro)
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+DESCRIPTION:Jogo 62 – Semifinal\nEstádio do Maracanã\, Rio de Janeiro\
+ nHorário local: 16:00 (Brasília)\nCopa do Mundo Feminina da FIFA Brasil
+  2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo64@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270725T190000Z
+DTEND:20270725T210000Z
+SUMMARY:⚽ FINAL (Rio de Janeiro)
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+DESCRIPTION:Jogo 64 – Final\nEstádio do Maracanã\, Rio de Janeiro\nHor
+ ário local: 16:00 (Brasília)\nCopa do Mundo Feminina da FIFA Brasil 202
+ 7. Horários sujeitos a alterações.
+END:VEVENT
+END:VCALENDAR

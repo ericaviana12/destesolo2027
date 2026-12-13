@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Copa Feminina 2027//PT-BR//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Copa 2027 – Porto Alegre (Estádio Beira-Rio)
+X-WR-TIMEZONE:America/Sao_Paulo
+COLOR:#8E24AA
+X-APPLE-CALENDAR-COLOR:#8E24AA
+BEGIN:VEVENT
+UID:copa2027-jogo6@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270626T210000Z
+DTEND:20270626T230000Z
+SUMMARY:⚽ Malaui x Argentina (Porto Alegre)
+LOCATION:Estádio Beira-Rio\, Porto Alegre
+DESCRIPTION:Jogo 6 – Fase de grupos – Grupo C\nEstádio Beira-Rio\, Po
+ rto Alegre\nHorário local: 18:00 (Brasília)\nCopa do Mundo Feminina da 
+ FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo15@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270629T000000Z
+DTEND:20270629T020000Z
+SUMMARY:⚽ Estados Unidos x Filipinas (Porto Alegre)
+LOCATION:Estádio Beira-Rio\, Porto Alegre
+DESCRIPTION:Jogo 15 – Fase de grupos – Grupo H\nEstádio Beira-Rio\, P
+ orto Alegre\nHorário local: 21:00 (Brasília)\nCopa do Mundo Feminina da
+  FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo20@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270630T180000Z
+DTEND:20270630T200000Z
+SUMMARY:⚽ Dinamarca x Marrocos (Porto Alegre)
+LOCATION:Estádio Beira-Rio\, Porto Alegre
+DESCRIPTION:Jogo 20 – Fase de grupos – Grupo B\nEstádio Beira-Rio\, P
+ orto Alegre\nHorário local: 15:00 (Brasília)\nCopa do Mundo Feminina da
+  FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo28@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270703T190000Z
+DTEND:20270703T210000Z
+SUMMARY:⚽ França x Camarões (Porto Alegre)
+LOCATION:Estádio Beira-Rio\, Porto Alegre
+DESCRIPTION:Jogo 28 – Fase de grupos – Grupo F\nEstádio Beira-Rio\, P
+ orto Alegre\nHorário local: 16:00 (Brasília)\nCopa do Mundo Feminina da
+  FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo38@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270705T220000Z
+DTEND:20270706T000000Z
+SUMMARY:⚽ Austrália x Malaui (Porto Alegre)
+LOCATION:Estádio Beira-Rio\, Porto Alegre
+DESCRIPTION:Jogo 38 – Fase de grupos – Grupo C\nEstádio Beira-Rio\, P
+ orto Alegre\nHorário local: 19:00 (Brasília)\nCopa do Mundo Feminina da
+  FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo48@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270709T000000Z
+DTEND:20270709T020000Z
+SUMMARY:⚽ Filipinas x Irlanda (Porto Alegre)
+LOCATION:Estádio Beira-Rio\, Porto Alegre
+DESCRIPTION:Jogo 48 – Fase de grupos – Grupo H\nEstádio Beira-Rio\, P
+ orto Alegre\nHorário local: 21:00 (Brasília)\nCopa do Mundo Feminina da
+  FIFA Brasil 2027. Horários sujeitos a alterações.
+END:VEVENT
+BEGIN:VEVENT
+UID:copa2027-jogo53@copa-feminina-2027
+DTSTAMP:20261211T220000Z
+DTSTART:20270712T190000Z
+DTEND:20270712T210000Z
+SUMMARY:⚽ 1º do Grupo E x 2º do Grupo F (Porto Alegre)
+LOCATION:Estádio Beira-Rio\, Porto Alegre
+DESCRIPTION:Jogo 53 – Oitavas de final\nEstádio Beira-Rio\, Porto Alegr
+ e\nHorário local: 16:00 (Brasília)\nCopa do Mundo Feminina da FIFA Bras
+ il 2027. Horários sujeitos a alterações.
+END:VEVENT
+END:VCALENDAR
