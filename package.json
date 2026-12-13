@@ -1,0 +1,12 @@
+{
+  "name": "deste-solo-2027",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portal independente da Copa do Mundo Feminina FIFA 2027 no Brasil",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "devDependencies": {
+    "vercel": "^48.0.0"
+  }
+}
